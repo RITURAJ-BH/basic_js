@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Color Flipper</title>
+  <script src="https://cdn.tailwindcss.com"></script> 
+</head>
+<body class="bg-gray-200 min-h-screen flex flex-col justify-between m-0"> 
+
+  <div class="flex sm:flex-row justify-center text-center items-center text-2xl sm:text-3xl font-extrabold gap-4 sm:gap-20 w-full h-[60px] bg-gray-400 px-4">
+    <div class="rounded-xl text-white">Color Flipper</div>
+    <div class="rounded-xl text-white">Simple Hex</div>
+  </div>
+
+
+  <main class="flex flex-col items-center">
+    <button id="btn" class="px-4 py-2 rounded-xl text-lg bg-purple-300 mb-10">Click here!</button>
+  </main>
+
+
+ <div class="w-[40%] h-[140px] ml-[32%] rounded-xl sm:mt-[500px] flex flex-col items-center justify-center absolute bg-black text-white space-y-2 shadow-lg">
+  <h3 class="text-lg font-semibold tracking-wide">Background Color</h3>
+  <span id="color" class="px-4 py-2 text-xl font-extrabold text-red-900 rounded-md">bg-gray-200</span>
+</div>
+
+
+
+
+  <script src="index.js"></script>
+</body>
+</html>
+
+    
+
+    <script>
+        const colors = [
+  "red",
+  "blue",
+  "green",
+  "yellow",
+  "orange",
+  "purple",
+  "pink",
+  "teal",
+  "indigo",
+  "cyan",
+  "lime",
+  "violet",
+  "brown",
+  "black",
+  "white",
+  "gray",
+  "#FF5733",  
+  "#33FF57",  
+  "#3357FF",  
+  "#FF33A1", 
+  "#A133FF",  
+  "#00FFFF",  
+  "#FFD700",  
+  "#F5F5DC",  
+  "#800000",  
+  "#4B0082",  
+  "#000000",  
+  "#FFFFFF",  
+  "#808080"   
+];
+
+const butn = document.getElementById('btn');
+const color = document.getElementById('color');
+
+butn.addEventListener("click", function () {
+  const randomNum = getRandomNumber();
+  document.body.style.backgroundColor = colors[randomNum];
+  color.textContent = colors[randomNum];
+});
+
+function getRandomNumber() {
+  return Math.floor(Math.random() * colors.length);
+}
+//for the hex we have to use the napthon method of the undesirrable
+
+    </script>
+</body>
+</html>
